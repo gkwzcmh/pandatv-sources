@@ -12,15 +12,13 @@
     { "key": "haohua", "name": "豪华", "type": 1, "api": "https://hhzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "aidan", "name": "艾旦", "type": 1, "api": "https://www.lovedan.net/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "modu", "name": "魔都", "type": 1, "api": "https://caiji.moduapi.cc/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
-    { "key": "jinying", "name": "金鹰", "type": 1, "api": "https://jyzyapi.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
+    { "key": "jinying", "name": "金鹰", "type": 1, "api": "https://jyzyapi.com/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "subo", "name": "速播", "type": 1, "api": "https://subocj.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "baofeng", "name": "暴风", "type": 1, "api": "https://apibfzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 },
     { "key": "wujin", "name": "无尽", "type": 1, "api": "https://api.wujinapi.me/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1 }
   ],
   "lives": [
-    { "name": "电视台直播·IPTV4 1080P(每日更新)", "type": 0, "url": "https://live.zbds.top/tv/iptv4.m3u", "ua": "okhttp/3.15" },
-    { "name": "电视台直播·IPTV4 备用线", "type": 0, "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u", "ua": "okhttp/3.15" },
-    { "name": "4K/8K 综合直播(5500+频道)", "type": 0, "url": "https://clun.top/lib/iptv.m3u", "ua": "okhttp/3.15" }
+    { "name": "电视台直播·IPTV4 1080P", "type": 0, "url": "https://live.zbds.top/tv/iptv4.m3u", "ua": "okhttp/3.15" }
   ],
   "parses": [],
   "flags": [],
